@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Prof. Orlando Donato Rocha Filho
 
 ### Instituto Federal do Maranhão — IFMA
