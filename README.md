@@ -54,6 +54,7 @@ teórica da prática em laboratório.
 | [Controle RGB PWM — BitDogLab](https://github.com/proforlandorochafilho/FPGA/tree/main/BitDogLab/Controle_RGB_PWM) | Controle RGB com PWM e FreeRTOS SMP |
 | [Videoaulas de osciloscópio](https://github.com/proforlandorochafilho/FPGA/tree/main/Videoaulas_Osciloscopio) | Instrumentação eletrônica e práticas de laboratório |
 | [Curso BitDogLab](https://github.com/proforlandorochafilho/Curso-BitDogLab) | Curso de programação em C para a BitDogLab V5.3.1, com Raspberry Pi Pico W, práticas modulares e experimentos com osciloscópio |
+| [BitDogLab — Configuração do VS Code](https://github.com/proforlandorochafilho/Curso-BitDogLab) | Guia passo a passo para instalação e configuração do Visual Studio Code, preparação do ambiente de desenvolvimento em C e utilização da Raspberry Pi Pico W na BitDogLab |
 
 ## Ensino e compartilhamento de conhecimento
 
