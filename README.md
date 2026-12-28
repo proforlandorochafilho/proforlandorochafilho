@@ -53,6 +53,7 @@ teórica da prática em laboratório.
 | [Gerador de sinais — ColorLight-i9](https://github.com/proforlandorochafilho/FPGA/tree/main/ColorLight_i9/Gerador_de_Sinais) | Desenvolvimento de geradores digitais |
 | [Controle RGB PWM — BitDogLab](https://github.com/proforlandorochafilho/FPGA/tree/main/BitDogLab/Controle_RGB_PWM) | Controle RGB com PWM e FreeRTOS SMP |
 | [Videoaulas de osciloscópio](https://github.com/proforlandorochafilho/FPGA/tree/main/Videoaulas_Osciloscopio) | Instrumentação eletrônica e práticas de laboratório |
+| [Curso BitDogLab](https://github.com/proforlandorochafilho/Curso-BitDogLab) | Curso de programação em C para a BitDogLab V5.3.1, com Raspberry Pi Pico W, práticas modulares e experimentos com osciloscópio |
 
 ## Ensino e compartilhamento de conhecimento
 
